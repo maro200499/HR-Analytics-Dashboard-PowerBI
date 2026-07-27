@@ -69,7 +69,7 @@ IBM HR Analytics Employee Attrition Dataset
 
 ## Screenshots
 
-(Add screenshots here)
+IN Files
 
 ---
 
